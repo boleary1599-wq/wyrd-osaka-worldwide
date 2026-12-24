@@ -13,3 +13,6 @@ Prominent permanent directory, rotating Record Shop of the Day, specialist genre
 
 ## Checkpoint
 Existing events.js contains fixed today/upcoming/worldwide labels and stale 20 December listings, including Kotsuma Pumpkin Festival on 22 December. No site modifications verified yet. Next: implement date-aware rendering, compact archive, refresh daily edition, verify boundary cases and live deployment. Independent editorial review required before sign-off; no numerical score without original framework.
+
+## Branding checkpoint — 24 December 2026
+CEO approved public identity Wyrd • Osaka. HTML title, masthead, hero eyebrow and footer simplified and source readback verified. Worldwide remains a subordinate section; URL and foliage design unchanged. Live deployment and expiry/calendar remain unverified.
