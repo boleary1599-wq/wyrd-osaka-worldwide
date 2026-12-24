@@ -16,3 +16,5 @@ Existing events.js contains fixed today/upcoming/worldwide labels and stale 20 D
 
 ## Branding checkpoint — 24 December 2026
 CEO approved public identity Wyrd • Osaka. HTML title, masthead, hero eyebrow and footer simplified and source readback verified. Worldwide remains a subordinate section; URL and foliage design unchanged. Live deployment and expiry/calendar remain unverified.
+
+Hero refinement: small OSAKA label moved beside WYRD on the same baseline, retaining 13px lettering and lime colour. Source readback verified; live layout pending.
