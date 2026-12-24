@@ -20,3 +20,5 @@ CEO approved public identity Wyrd • Osaka. HTML title, masthead, hero eyebrow 
 Hero refinement: small OSAKA label moved beside WYRD on the same baseline, retaining 13px lettering and lime colour. Source readback verified; live layout pending.
 
 Wordmark refinement: green period doubles as O in Osaka; small SAKA follows with 2px margin. Accessible heading remains Wyrd Osaka. Source verified, live appearance pending.
+
+Wordmark spacing refinement: SAKA increased to 18px, tracking .21em and dot gap 12px; source verified, live visual review pending.
