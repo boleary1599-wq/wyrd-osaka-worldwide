@@ -84,3 +84,18 @@ This is a live research register, not a claim of exhaustive scraping. Daily rese
 | [Osaka International Art](https://osaka-international-art.com/about/) | Official organiser | Date discrepancy with public programme Jan 28–31 vs Jan 29–31 may be preview; hold pending event-detail confirmation. |
 
 Search protocol: partition daily, next seven days, next 30 days and forward 90-day specialist deadlines. Capture dated index coverage before detail review; classify each source as checked, partial, blocked or queued, distinguish official event details from attributed aggregators, and record visitor fee separately from exhibitor fee; never infer availability from an old listing. This adds 17 source entries to 46 (63 registered), not 63 exhaustively harvested. Zindies Osaka and DIY BOOKS 14-item Kansai calendar checked; overlap reconciled by event name/date/venue, source-level raw counts not added together. Primary application-form check revealed free en book's form closed. Retain provisional Osaka Apr 3 and May 22 dates in lead register only until organiser supplies confirmed details. More general event listings sampled; do not claim complete daily sweep.
+
+
+## 28 December — competitor and live venue sweep II
+
+| Source | Role | Status / scope |
+|---|---|---|
+| [Osaka Scene](https://osakascene.com/) | English-language editorial competitor | Homepage and December monthly guide checked; broad events, culture and city life. Use as discovery, verify primary links, never copy editorial text. |
+| [Yao-net event calendar](https://yao-net.com/moyooshi/) | Japanese general events | Dated listing/category discovery; 268 raw records surfaced, not exhaustive or verified unique events. |
+| [Roam Osaka](https://roamosaka.com/ja/events/flea-markets/) | Markets and antiques | Flea-market index sampled; individual records need current organiser checks. |
+| [Naniwa Sanpo](https://naniwa-sanpo.com/) | Neighbourhood discovery | Index surfaced; detail/date check queued. |
+| [Time Out Market Osaka](https://www.timeout.com/time-out-market-osaka/things-to-do/shows-events) | Venue-specific events | Programme index surfaced; narrow remit, not citywide coverage. |
+| [Absinthe Underground](https://www.absintheunderground.com/events) | Arts/comedy/music venue | Index sampled; current dates not confirmed; hold stale listings. |
+| [HARD RAIN](https://hardrain-web.net/schedule2701.html) | Primary underground music venue | Full official January calendar (18 shows) inspected; six selected records admitted. Doors, show start, advance/door price and drinks distinguished. Remaining shows not rejected, queued for editorial selection. |
+
+Competitor conclusion: WYRD is not unique as an Osaka event calendar. Its intended differentiation is unusual/independent culture, Japanese-language primary sources, specialist zine coverage, underground music, folklore, screen/theatre, local walks and online rituals/talks, with transparent evidence and rolling archive. The priority is coverage and reliability over volume alone. 70 registered sources, of which many remain partial; 62 event records after six additions. Recheck date windows and sources at each daily run rather than recycling stale records. 
