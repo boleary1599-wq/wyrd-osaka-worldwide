@@ -59,3 +59,28 @@ This is a live research register, not a claim of exhaustive scraping. Daily rese
 - Cross-source confirmations: Hell organiser + venue; immersive comedy organiser + venue; BNSU venue detail + Hakoyoru; art list + museums/Takeo; ritual portal + shrine; antiques date list + item details. Where no independent source was found, the official venue/organiser or promoter/market listing is named; do not conflate with independently confirmed details. Admission not verified is not free. Remaining capacity not confirmed.
 - Duplicate Happy Antique Market Jan 23–24 merged. Separate sessions and dates retained. Overnight end dates roll into following JST day (day-granularity still means they remain listed until that final calendar date ends). Do not publish unconfirmed recurrence assumptions.
 - Independent Editor challenged specific evidence and corrected misleading calendar dates. This is a curated first pass, not exhaustive ingestion. Next sweep: full Hakoyoru Osaka date pages, HOKAGE/BEARS calendars, Peatix, Lmaga, galleries, small theatres; extend venue register and count candidates per source. Add missing price/hour evidence and renew existing online records.
+
+
+## 28 December — source expansion and specialist publishing sweep
+
+| Source | Role | 28 Dec coverage and outcome |
+|---|---|---|
+| [Zindies Osaka calendar](https://zindies.co/events/all/osaka) | Zine discovery | Dated Jan–Mar Osaka view checked; distinguish unofficial listings, workshops, retail and curated fairs. |
+| [DIY BOOKS Kansai](https://diybooks.jp/pages/zine-event-all-kansai) | Zine discovery | 14 listed Kansai items Jan–Jun; followed organiser links; broad manga/literary fairs excluded from specialist shortlist. |
+| [Machi no ZINE Fest](https://zine-fest.tou10.jp/) | Organiser calendar | Kobe Feb 20–21 and Nagaokakyo Mar 6–7 advertised; latter official fee ¥4,500/day; broader original goods permitted. |
+| [BOOK CULTURE CLUB](https://note.com/bookcultureclub/n/n14764ff42f86) | Organiser calendar | Kobe Feb 28 themed fairs; Osaka Apr 3 and May 22 provisional; no confirmed venue/fee for provisional dates. |
+| [Community bookstore en book](https://note.com/enbookmentstore) | Venue/organiser | Jan–Feb free exhibitor listing corroborated by venue announcement; linked form closed, late admission unverified. |
+| [oneissue](https://note.com/zine_oneissue) | Organiser | Jan 31 Hirakata, 11–16, ten stalls, free admission, no public exhibitor applications. |
+| [Libro Libero](https://note.com/librolibero) | Organiser | Jan 11 Free Book Day at cuebooks; details via organiser; no current exhibitor availability confirmed. |
+| [Taiyo to Harinezumi](https://taihari.com/) | Gallery/organiser | Hari Books Feb 5–Mar 28; ¥3,500 +30%, apply Dec 31, deliver Jan 31. Official detail checked. |
+| [vow's space & cafe](https://www.instagram.com/vowcafe/) | Venue | Abeno Feb 21 aggregated via Zindies; venue IG link sourced; direct announcement not read, invitation status unknown. |
+| [INSECTS](https://insec2.com/) | Organiser | Official Kitakagaya Zine Fair dates/fee verified; Dec 23 application deadline from listing; no late availability verified. |
+| [Osaka Zine + DIY Fest](https://ozdfest.themedia.jp/) | Organiser | Official account cited by event listing; direct website not read; March dates and deadline from attributed listings; follow official guide. |
+| [HONO](https://zindies.co/facilities/161) | Venue discovery | Jan 28–30 from Zindies with attributed Instagram lead; no live official exhibitor guide checked. |
+| [club vijon](https://vijon.jp/schedule/calendar/) | Official music venue | January dates calendar sampled; details not individually validated, no new music records admitted. |
+| [Umeda Zeela](https://www.osaka-zeela.jp/schedule/calendar/2027/01/) | Official music venue | January dated index sampled; individual details pending. |
+| [PERIDOT Art Center](https://www.kanransekiartcenter.com/) | Official gallery | The Spinning Vortex individual show dates and closures checked. |
+| [ATC Hall](https://atchall.com/users/event/) | Official venue directory | Calendar sampled; generic commercial fairs excluded from zine shortlist. |
+| [Osaka International Art](https://osaka-international-art.com/about/) | Official organiser | Date discrepancy with public programme Jan 28–31 vs Jan 29–31 may be preview; hold pending event-detail confirmation. |
+
+Search protocol: partition daily, next seven days, next 30 days and forward 90-day specialist deadlines. Capture dated index coverage before detail review; classify each source as checked, partial, blocked or queued, distinguish official event details from attributed aggregators, and record visitor fee separately from exhibitor fee; never infer availability from an old listing. This adds 17 source entries to 46 (63 registered), not 63 exhaustively harvested. Zindies Osaka and DIY BOOKS 14-item Kansai calendar checked; overlap reconciled by event name/date/venue, source-level raw counts not added together. Primary application-form check revealed free en book's form closed. Retain provisional Osaka Apr 3 and May 22 dates in lead register only until organiser supplies confirmed details. More general event listings sampled; do not claim complete daily sweep.
