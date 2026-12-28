@@ -1,5 +1,5 @@
-const categories={sound:"Music",art:"Art",culture:"Culture",folklore:"Ritual & folklore",walks:"WYRD walks",theatre:"Comedy & theatre",records:"Record shops"};
-const departments=[["sound","Music","Underground sound and live music"],["art","Art","Uncanny exhibitions and independent galleries"],["culture","Culture","Curious talks, markets and gatherings"],["folklore","Ritual & folklore","Seasonal customs and strange stories"],["walks","WYRD walks","Explore the overlooked city"],["theatre","Comedy & theatre","Experimental and participatory performance"],["records","Record shops","Independent shops and crate digging"],["archive","This Time Next Year","Past discoveries by calendar month"]];
+const categories={sound:"Music",art:"Art",culture:"Culture",regular:"Regular Osaka",folklore:"Ritual & folklore",walks:"WYRD walks",theatre:"Comedy & theatre",records:"Record shops"};
+const departments=[["sound","Music","Underground sound and live music"],["art","Art","Uncanny exhibitions and independent galleries"],["culture","Culture","Curious talks, markets and gatherings"],["regular","Regular Osaka","Food, festivals and popular outings"],["folklore","Ritual & folklore","Seasonal customs and strange stories"],["walks","WYRD walks","Explore the overlooked city"],["theatre","Comedy & theatre","Experimental and participatory performance"],["records","Record shops","Independent shops and crate digging"],["archive","This Time Next Year","Past discoveries by calendar month"]];
 const page=new URLSearchParams(location.search).get("page")||"home";
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem("wyrd-saved")||"[]"))}catch{}
 const $=id=>document.getElementById(id);
@@ -25,7 +25,7 @@ function card(e,day){
  const c=el("article","card");const photo=el("div","card-image "+e.image);photo.append(el("span","category",categories[e.category]||e.category),bookmark(e));c.append(photo);
  const b=el("div","card-body");b.append(el("div","card-date",e.date),el("h3","",e.title),el("p","venue",e.venue),el("p","description",e.desc));
  const meta=el("div","meta");meta.append(el("span","price",e.price),el("span","",e.range));b.append(meta);
- const a=el("div","card-actions");a.append(details(e));if(!e.online)a.append(link("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(e.venue+", Japan"),"Map","map-link"));b.append(a,el("div","source-note",note(e,day)));c.append(b);return c;
+ const a=el("div","card-actions");a.append(details(e));if(e.id==="enlightenment-20270106")a.append(link("https://enlightenment-immersive.jp/","Organiser","source-link"));if(!e.online)a.append(link("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(e.venue+", Japan"),"Map","map-link"));b.append(a,el("div","source-note",note(e,day)));c.append(b);return c;
 }
 function fill(node,items,day,empty="No verified current listings yet. Check back after the next bulletin."){node.replaceChildren();if(!items.length)node.append(el("p","empty",empty));else items.forEach(e=>node.append(card(e,day)))}
 function featureCard(e,day){if(!e)return el("p","empty","No verified current Osaka event to feature. Check back after the next bulletin.");
@@ -38,8 +38,23 @@ function archive(node,day,q){node.replaceChildren();node.className="archive-list
  if(!past.length)node.append(el("p","empty","No matching archived events."));
 }
 function matches(e,q){return [e.title,e.venue,e.desc,e.date,e.range,e.price,categories[e.category]].join(" ").toLowerCase().includes(q.toLowerCase())}
+function renderOuting(day){
+ const groupIds=["expo-ramen-20261226","expo-tower-20261228","expo-drone-20261225"];
+ const items=groupIds.map(id=>events.find(e=>e.id===id));
+ const target=$(page==="home"?"homeOuting":"pageOuting");if(!target)return;
+ target.replaceChildren();target.hidden=true;
+ if(!["home","osaka","regular"].includes(page)||items.some(e=>!e||e.start>day||e.end<day))return;
+ target.hidden=false;
+ target.append(el("h2","","An afternoon and evening at Expo Park"));
+ const box=el("article","card");const body=el("div","card-body");
+ body.append(el("p","description","28–30 December · One park visit, three events. Suggested route: arrive around 14:00 via the central or Japanese Garden-front gate; enjoy ramen and gyoza, see the tower projections from 17:00, then walk to Momijigawa Lawn for the 19:15 drone show. Restricted paths after 17:00; leave by 21:00."));
+ const steps=["14:00 · Food stalls","17:00 · Tower projection","19:15 · Drone show"];
+ items.forEach((e,i)=>{const p=el("p","");p.append(el("strong","",steps[i]+" — "),link(e.url,e.title,"source-link"));body.append(p)});
+ body.append(el("p","price","Per adult: ¥450 park entry once + ¥1,000 ramen + drone ticket ¥3,800 advance / ¥4,500 door; gyoza and other extras additional."),el("p","source-note","Suggested itinerary, not a package ticket. Check drone ticket availability, weather and gate restrictions with the organisers."));
+ box.append(body);target.append(box);
+}
 function render(){
- const day=todayISO();$("editionDate").textContent=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(edition.updated+"T00:00:00Z")).toUpperCase();$("savedCount").textContent=saved.size;
+ const day=todayISO();renderOuting(day);$("editionDate").textContent=new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}).format(new Date(edition.updated+"T00:00:00Z")).toUpperCase();$("savedCount").textContent=saved.size;
  if(page==="home"){const s=selectSections(day);$("feature").replaceChildren(featureCard(s.feature,day));fill($("secondary"),s.secondary,day);fill($("online"),s.online.slice(0,3),day);fill($("upcoming"),s.upcoming.slice(0,6),day);return}
  const q=$("search").value;const label=departments.find(d=>d[0]===page)?.[1]||({online:"Online events",osaka:"All Osaka events",saved:"Saved discoveries"}[page]||"Discoveries");$("pageHeading").textContent=label;document.title=label+" · WYRD Osaka";
  if(page==="archive"){archive($("pageContent"),day,q);return}

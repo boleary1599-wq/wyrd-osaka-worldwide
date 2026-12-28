@@ -1,4 +1,4 @@
-const edition = { updated: "2026-12-27", featureId: "kansai-day1", featureSelected: "2026-12-27" };
+const edition = { updated: "2026-12-29", featureId: "satantango-20261229", featureSelected: "2026-12-29" };
 const events = [
   {
     "id": "sako",
@@ -1104,5 +1104,77 @@ const events = [
     "priority": 0,
     "online": false,
     "checked": "2026-12-28"
+  },
+  {
+    "id": "expo-tower-20261228",
+    "category": "art",
+    "title": "Tower of the Sun — Projection Spectacle",
+    "venue": "Expo ’70 Commemorative Park, Sun Plaza, Suita",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "date": "28–30 Dec · 17:00–21:00",
+    "range": "Last park entry 20:30; projections roughly every 15 minutes",
+    "price": "Free show + ¥450 adult park entry",
+    "desc": "Yoichi Ochiai’s light and sound project brings the memories of Osaka’s 1970 and 2025 expos together on the Tower of the Sun. A limited viewing area is open in Sun Plaza; timings may change with congestion.",
+    "url": "https://www.mapping-expo70.com/",
+    "source": "Official projection project / Osaka Prefecture",
+    "image": "gallery",
+    "priority": 85,
+    "online": false,
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "expo-ramen-20261226",
+    "category": "regular",
+    "title": "Ramen & Gyoza EXPO — Final Act",
+    "venue": "Expo ’70 Commemorative Park, Festival Plaza, Suita",
+    "start": "2026-12-26",
+    "end": "2026-12-30",
+    "date": "26–30 Dec · 11:00–21:00",
+    "range": "Last order 20:30; food separately priced",
+    "price": "¥1,000 per ramen + ¥450 adult park entry",
+    "desc": "The final round of the national ramen festival brings ten ramen shops and a concurrent gyoza fair to Festival Plaza. Gyoza prices vary by stall; check broth and fillings for dietary requirements. Outdoor event; cancellation possible in bad weather.",
+    "url": "https://ramen-expo.com/",
+    "source": "Official festival / Expo Park event listing",
+    "image": "folklore",
+    "priority": 0,
+    "online": false,
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "expo-drone-20261225",
+    "category": "regular",
+    "title": "Illuminight Expo — Winter Drone Show",
+    "venue": "Expo ’70 Commemorative Park, Momijigawa Lawn, Suita",
+    "start": "2026-12-25",
+    "end": "2026-12-30",
+    "date": "25–30 Dec · 17:00–20:00; drones 18:00 & 19:15",
+    "range": "19:15 is revised second show; exit park by 21:00",
+    "price": "¥3,800 advance / ¥4,500 door + ¥450 park entry",
+    "desc": "A 500-drone spectacle, including a Pac-Man opening sequence, night bubbles and lanterns. Lantern participation costs extra. Time was revised on 27 December; check the organiser’s notices for weather changes and ticket availability before travelling.",
+    "url": "https://illuminight-expo.redcliff-inc.co.jp/",
+    "source": "Official REDCLIFF organiser timetable, revised 27 Dec",
+    "image": "sound",
+    "priority": 0,
+    "online": false,
+    "checked": "2026-12-29"
+  },
+  {
+    "id": "enlightenment-20270106",
+    "category": "art",
+    "title": "ENLIGHTENMENT JAPAN — Vivaldi’s Four Seasons",
+    "venue": "Osaka City Museum of Fine Arts, Central Hall, Tennoji",
+    "start": "2027-01-06",
+    "end": "2027-01-11",
+    "date": "6–11 Jan · 17:45, 18:30, 19:15, 20:00, 20:45",
+    "range": "No shows 28 Dec–5 Jan; 30-minute sessions; check chosen date",
+    "price": "Discounted adult ¥2,500 weekday / ¥2,800 weekends & holiday",
+    "desc": "An immersive light-and-sound installation in the museum’s grand hall, set to Vivaldi’s Four Seasons. The New Year performance break means this is an upcoming outing, not an event for today. Check session availability on the official ticket page.",
+    "url": "https://eplus.jp/sf/detail/4555290001",
+    "source": "Official event ticket agent eplus / organiser https://enlightenment-immersive.jp/",
+    "image": "gallery",
+    "priority": 82,
+    "online": false,
+    "checked": "2026-12-29"
   }
 ];
