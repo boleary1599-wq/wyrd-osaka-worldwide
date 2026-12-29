@@ -1,0 +1,35 @@
+/* Shared WYRD Walks layout. The site stylesheet supplies the palette, masthead, navigation and footer. */
+.walk-page { background:var(--black); color:var(--cream); }
+.walk-page .top a[aria-current="page"] { color:var(--lime); text-decoration:underline; text-underline-offset:6px; }
+.walk-masthead { padding-top:clamp(30px,5vw,62px); padding-bottom:30px; }
+.walk-back { display:inline-block; margin-bottom:36px; }
+.walk-masthead .overline { margin-bottom:15px; }
+.walk-masthead h1 { font:400 clamp(52px,8vw,100px)/.96 Georgia,serif; letter-spacing:-.05em; margin:0 0 18px; }
+.walk-masthead .subtitle { font:400 clamp(22px,3vw,35px)/1.2 Georgia,serif; color:var(--cream); margin:0 0 25px; }
+.walk-meta { color:var(--light); font-size:12px; font-weight:650; letter-spacing:.06em; border-top:1px solid var(--line); padding-top:13px; line-height:1.7; }
+.walk-panorama figure { margin:0; }
+.walk-page figure img { display:block; width:100%; height:auto; background:var(--forest); border:1px solid var(--line); }
+.walk-page figcaption { color:var(--light); font-size:13px; line-height:1.5; padding-top:9px; }
+.walk-page .essay { max-width:810px; margin:48px auto 0; padding:0 25px; font:18px/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+.walk-page .essay p { margin:0 0 1.25em; }
+.walk-page .essay h2, .walk-page .route h2, .walk-sources h2 { font:400 clamp(29px,4vw,43px)/1.1 Georgia,serif; color:var(--cream); letter-spacing:-.025em; margin:1.9em 0 .8em; }
+.walk-page .essay figure { margin:34px 0 40px; }
+.walk-page .essay > figure:has(img[width="1153"]), .walk-page .essay > figure:has(img[width="1152"]) { max-width:480px; margin-inline:auto; }
+.walk-page .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:30px 0 36px; align-items:start; }
+.walk-page .pair figure { margin:0; min-width:0; }
+.walk-page .essay blockquote { margin:32px 0 38px; padding:12px 24px; border-left:3px solid var(--moss); background:var(--forest); font:italic 21px/1.55 Georgia,serif; color:var(--cream); }
+.walk-page .route,.walk-sources { max-width:760px; margin:48px auto; padding:24px; border:1px solid var(--line); background:var(--forest); font:15px/1.65 system-ui,sans-serif; color:var(--light); overflow-wrap:anywhere; }
+.walk-page .route h2,.walk-sources h2 { margin:0 0 18px; font-size:32px; }
+.walk-page .waypoints { margin:18px 0; padding:0 0 0 24px; border-left:2px solid var(--moss); list-style:none; }
+.walk-page .waypoints li { position:relative; padding:8px 0; color:var(--cream); }
+.walk-page .waypoints li:before { content:''; position:absolute; left:-30px; top:15px; width:10px; height:10px; background:var(--lime); border:2px solid var(--forest); border-radius:50%; }
+.walk-page .small { font-size:13px; color:var(--light); }
+.walk-sources { margin-bottom:64px; }
+.walk-sources summary { cursor:pointer; font-weight:700; color:var(--lime); }
+.walk-sources details { border-top:1px solid var(--line); padding:15px 0 0; }
+.walk-sources ul { padding-left:20px; }
+.walk-sources li { margin:8px 0; }
+.walk-sources a,.walk-page .essay a { color:var(--lime); text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:760px) { .walk-page .route,.walk-sources { margin-inline:5%; } .walk-masthead h1 { font-size:clamp(46px,11vw,72px); } }
+@media(max-width:600px) { .walk-back { margin-bottom:25px; } .walk-page .essay { margin-top:32px; padding:0 5%; font-size:17px; line-height:1.75; } .walk-page .pair { grid-template-columns:1fr; gap:22px; } .walk-page .essay figure { margin-block:27px 32px; } .walk-page .pair figure { margin:0; } .walk-page .route,.walk-sources { padding:20px; margin-block:32px; } .walk-page .essay blockquote { padding:12px 17px; } .walk-page .top nav { flex-wrap:wrap; gap:8px 14px; } }
+@media print { .walk-page { color:#111; background:white; } .walk-page .top,.walk-back,.walk-page footer { display:none; } .walk-page .essay { max-width:none;font-size:12pt; } .walk-page .essay h2,.walk-masthead h1,.walk-masthead .subtitle,.walk-page .route h2,.walk-sources h2 { color:#111; } .walk-page .route,.walk-sources { color:#222;background:white; } .walk-page figcaption,.walk-meta,.walk-page .small,.walk-page .waypoints li { color:#444; } .walk-page figure { break-inside:avoid; } .walk-page .pair { break-inside:avoid; } .walk-page h2 { break-after:avoid; } }
