@@ -142,3 +142,7 @@ Original GLC–TRAVEL v1.1 Card A, Index and current WYRD Bible consulted. Separ
 
 ### 1 January 2027 — D3 partial numerical GLC at CEO request
 Card A actual D3, 14/20 tests assessed. Writer A1 4/5/P/P=9/10, A2 5/4/4/5=18/20, A3 3/4/4/4=15/20, A4 4/4/5/4=17/20, A5 all P; total 59/70. Independent Editor A1 4/5/P/P=9/10, A2 5/5/4/5=19/20, A3 4/4/4/5=17/20, A4 5/4/5/5=19/20, A5 all P; total 64/70. Writer stricter on voice, early godlessness hook and evidentiary precision; Editor favours strong opening/ending and living community context. Pending practical/map footer and four visual tests; no extrapolation, averaging, overall /100 or publication certification. Tone gate remains open. D4 local fixes advised; no manuscript changes.
+
+
+### 1 January 2027 — Yodogawa Shrine D4
+Applied D3 GLC recommendations: restored observed priest gesture without identifying the implement; cut redundant weather summary, no-gods hook and artificial connective phrases; distinguished Osaka City's 1951 combined shrine re-establishment from the shrine's 1953 enshrinement ceremony. Retained teenage cheers, piracy, displaced gods, Buson and venison. Independent Editor challenged the actual proposed text and recommended qualifying the voluntary donation as soup-only and avoiding invented author uncertainty; both implemented. D4 presented for author review in chat, no new score, photo assembly, approval or publication. Next author feedback and practical/visual checks.
