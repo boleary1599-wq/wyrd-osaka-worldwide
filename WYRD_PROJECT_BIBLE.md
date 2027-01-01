@@ -182,3 +182,7 @@ CEO requested a photograph-equipped version ready for blog upload, not public de
 
 ### 1 January 2027 — Mobile-readable illustrated PDF proof
 CEO rejected standalone HTML delivery on phone and approved readable illustrated proof instead. Converted exact private D7 article to six narrow portrait PDF pages in WYRD dark woodland palette, preserving all five photographs, captions, prose, location information and 11 linked references. All six rendered pages visually inspected after repagination; Japanese sign and shrine name render, no clipping or missing photographs. Private PDF saved as WYRD_Yodogawa_Shrine_Illustrated_Preview.pdf, Library ID libfile_3c56464e4e708191b1ad924b670ecbed. No manuscript change, new GLC score, web deployment, or clearance of recognisable volunteer photographs; this is a review proof rather than the upload source.
+
+
+### 1 January 2027 — Yodogawa D7 publication authorised
+CEO explicitly requested public posting after review of the private illustrated proof and disclosure of recognisable adult volunteers. Author approval treated as publication approval, not independently verified individual consent. Article prose unchanged; five original photographs, captions, alt text, eleven references and practical location links retained. Separate public relative image paths, blog index and homepage latest story card prepared for atomic commit. No video, no close-up of young attendants, no private route or GPS metadata. No additional GLC score; live deployment verification pending.
