@@ -138,3 +138,7 @@ D2 rejected by CEO for flat, school-essay prose. Master Index and WYRD Bible con
 
 ### 1 January 2027 — D3 GLC qualitative reassessment
 Original GLC–TRAVEL v1.1 Card A, Index and current WYRD Bible consulted. Separate AI Editor challenged the exact delivered D3. Both agree eyewitness opening, displaced gods, Buson's specific recollection and pay-what-you-like ending are strengths; residual school-essay phrases remain ('It was a wet start to 2027', 'Hence its former name', 'Last night’s culinary curiosity'), and the early no-gods hook repeats the stronger villagers’ lament. D4: deletion-first local line edits, restore priest's observed midnight action without naming the implement, clarify shrine rebuilding vs 1953 enshrinement if needed; practical location and visual sequence pending. No full numerical score, independent human approval or publication; no prose changes in this assessment.
+
+
+### 1 January 2027 — D3 partial numerical GLC at CEO request
+Card A actual D3, 14/20 tests assessed. Writer A1 4/5/P/P=9/10, A2 5/4/4/5=18/20, A3 3/4/4/4=15/20, A4 4/4/5/4=17/20, A5 all P; total 59/70. Independent Editor A1 4/5/P/P=9/10, A2 5/5/4/5=19/20, A3 4/4/4/5=17/20, A4 5/4/5/5=19/20, A5 all P; total 64/70. Writer stricter on voice, early godlessness hook and evidentiary precision; Editor favours strong opening/ending and living community context. Pending practical/map footer and four visual tests; no extrapolation, averaging, overall /100 or publication certification. Tone gate remains open. D4 local fixes advised; no manuscript changes.
