@@ -299,3 +299,7 @@ CEO is interested in eventually moving WYRD's GPT editorial workload to the loca
 
 ## 2 January 2027 — Record Map #002 TOTOTO
 Author-approved D3 banked in native Google Docs (1MITjeIQTlohWp67EwUwATGoBBLB5ypzzWlyJDYft1Z8). Text-only article blog/tototo-records.html and blog index committed and exact HTML readback verified (61174aa20c2fa191d0722c0bd3ab7d3a8ac6eaa9; 18400cf7882d43046ab83e64504555dac67607bf). Original photographs, dedicated Record Map navigation, live deployment, independent editorial sign-off and original framework retrieval remain outstanding. No prose revision or score in this publication step.
+
+
+### TOTOTO photo publication
+All ten originals transferred via private Google Drive staging and embedded as WebP data URLs in article HTML, with lead photo, three-paragraph rhythm and Rabbit Holes section. Commit 460502f47fc6c5cb5494307397eaa329b40d51f6. Live deployment and dedicated navigation still unverified. Reuse Drive raw-base64 bridge for future binary uploads.
