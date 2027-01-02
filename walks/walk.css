@@ -30,6 +30,10 @@
 .walk-sources ul { padding-left:20px; }
 .walk-sources li { margin:8px 0; }
 .walk-sources a,.walk-page .essay a { color:var(--lime); text-decoration:underline; text-underline-offset:3px; }
+/* Magazine articles also need visible links; do not inherit the navigation reset. */
+.walk-page .magazine-essay a { color:var(--lime); font-weight:650; text-decoration:underline; text-decoration-thickness:1.5px; text-underline-offset:3px; }
+.walk-page .magazine-essay a:hover { color:white; }
+@media print { .walk-page .magazine-essay a { color:#111; text-decoration:underline; } }
 @media(max-width:760px) { .walk-page .route,.walk-sources { margin-inline:5%; } .walk-masthead h1 { font-size:clamp(46px,11vw,72px); } }
 @media(max-width:600px) { .walk-back { margin-bottom:25px; } .walk-page .essay { margin-top:32px; padding:0 5%; font-size:17px; line-height:1.75; } .walk-page .pair { grid-template-columns:1fr; gap:22px; } .walk-page .essay figure { margin-block:27px 32px; } .walk-page .pair figure { margin:0; } .walk-page .route,.walk-sources { padding:20px; margin-block:32px; } .walk-page .essay blockquote { padding:12px 17px; } .walk-page .top nav { flex-wrap:wrap; gap:8px 14px; } }
 @media print { .walk-page { color:#111; background:white; } .walk-page .top,.walk-back,.walk-page footer { display:none; } .walk-page .essay { max-width:none;font-size:12pt; } .walk-page .essay h2,.walk-masthead h1,.walk-masthead .subtitle,.walk-page .route h2,.walk-sources h2 { color:#111; } .walk-page .route,.walk-sources { color:#222;background:white; } .walk-page figcaption,.walk-meta,.walk-page .small,.walk-page .waypoints li { color:#444; } .walk-page figure { break-inside:avoid; } .walk-page .pair { break-inside:avoid; } .walk-page h2 { break-after:avoid; } }
