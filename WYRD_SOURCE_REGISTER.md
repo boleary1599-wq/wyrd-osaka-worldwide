@@ -99,3 +99,14 @@ Search protocol: partition daily, next seven days, next 30 days and forward 90-d
 | [HARD RAIN](https://hardrain-web.net/schedule2701.html) | Primary underground music venue | Full official January calendar (18 shows) inspected; six selected records admitted. Doors, show start, advance/door price and drinks distinguished. Remaining shows not rejected, queued for editorial selection. |
 
 Competitor conclusion: WYRD is not unique as an Osaka event calendar. Its intended differentiation is unusual/independent culture, Japanese-language primary sources, specialist zine coverage, underground music, folklore, screen/theatre, local walks and online rituals/talks, with transparent evidence and rolling archive. The priority is coverage and reliability over volume alone. 70 registered sources, of which many remain partial; 62 event records after six additions. Recheck date windows and sources at each daily run rather than recycling stale records. 
+
+
+## 2 January 2027 — international touring recovery batch (partial)
+
+| Source | Role | Status / scope |
+|---|---|---|
+| [Festival Hall](https://www.festivalhall.jp/events/6967/) | Official venue | One individual Osaka listing checked: Little Feat, 4 Jan, 18:00; standard reserved seats ¥15,800–¥18,900; U25/VIP separately listed. Inventory unverified. Full venue calendar not swept. |
+| [SMASH Japan](https://smash-jpn.com/live/?id=4784) | Official promoter | One Osaka detail block checked: Fontaines D.C., 31 Jan, Namba Hatch; sold out, no day tickets. No other artist calendar coverage claimed. |
+| [Creativeman](https://www.creativeman.co.jp/artist/2027/02weezer/) | Official promoter | One Osaka detail block checked: Weezer, 16 Feb, Zepp Osaka Bayside; ¥18,000 plus drink, inventory unverified. Other city blocks excluded. |
+
+Nakanoshima Museum of Art: rechecked Sako Teppei exhibition in [Japanese](https://nakka-art.jp/exhibition-post/osaka-directory-dir14/) and [English](https://nakka-art.jp/en/exhibition-post/osaka-directory-dir14-en/). Japanese date and English detail table agree through 17 January 2027; English heading erroneously says 2028. Free, 10:00–17:00; reopened after 1 Jan. Replaced expired feature with this verified active exhibition. Three new candidate events, three accepted, zero duplicates; prior 66 records retained (69 total), other check dates and secondary priorities retained. Event commit 414b34279d84e9e59c9ba999b512b92595fe2e29 read back exactly. This is a targeted recovery after the morning run did not publish, not a full daily/date-window sweep or proof the scheduled pipeline is repaired. Remaining source calendars queued. No changes to layout, archive rules or articles. No ticket sales inferred.
