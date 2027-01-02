@@ -1,4 +1,4 @@
-const edition = { updated: "2026-12-29", featureId: "satantango-20261229", featureSelected: "2026-12-29" };
+const edition = { updated: "2027-01-02", featureId: "sako", featureSelected: "2027-01-02" };
 const events = [
   {
     "id": "sako",
@@ -15,7 +15,7 @@ const events = [
     "start": "2026-12-19",
     "end": "2027-01-17",
     "online": false,
-    "checked": "2026-12-27"
+    "checked": "2027-01-02"
   },
   {
     "id": "b1",
@@ -1176,5 +1176,59 @@ const events = [
     "priority": 82,
     "online": false,
     "checked": "2026-12-29"
+  },
+  {
+    "id": "little-feat-20270104",
+    "category": "sound",
+    "title": "Little Feat: The Last Farewell Tour",
+    "venue": "Festival Hall, Nakanoshima",
+    "date": "4 Jan · 18:00",
+    "range": "Reserved seats; availability unverified",
+    "price": "¥15,800–¥18,900 standard seats; U25 ¥8,900; VIP ¥50,000",
+    "desc": "The American roots-rock band brings its farewell tour to Osaka, presented by Billboard Live.",
+    "url": "https://www.festivalhall.jp/events/6967/",
+    "source": "Official Festival Hall programme",
+    "image": "sound",
+    "start": "2027-01-04",
+    "end": "2027-01-04",
+    "online": false,
+    "checked": "2027-01-02",
+    "priority": 0
+  },
+  {
+    "id": "fontaines-dc-20270131",
+    "category": "sound",
+    "title": "Fontaines D.C. — Japan 2027",
+    "venue": "Namba Hatch, Minatomachi",
+    "date": "31 Jan · doors 17:00, start 18:00",
+    "range": "SOLD OUT · no day tickets",
+    "price": "Sold out (was ¥11,000 standing / ¥12,500 reserved + drink)",
+    "desc": "The Dublin band’s Osaka appearance is part of its January Japan tour. SMASH confirms the show is sold out and there will be no tickets at the door.",
+    "url": "https://smash-jpn.com/live/?id=4784",
+    "source": "Official SMASH Osaka listing",
+    "image": "sound",
+    "start": "2027-01-31",
+    "end": "2027-01-31",
+    "online": false,
+    "checked": "2027-01-02",
+    "priority": 0
+  },
+  {
+    "id": "weezer-20270216",
+    "category": "sound",
+    "title": "Weezer — Japan 2027",
+    "venue": "Zepp Osaka Bayside, Sakurajima",
+    "date": "16 Feb · doors 18:00, start 19:00",
+    "range": "Standing or reserved seating; availability unverified",
+    "price": "¥18,000 + one drink",
+    "desc": "The American alternative-rock band's February Japan tour stops at Zepp Osaka Bayside. Check the official promoter for ticket availability.",
+    "url": "https://www.creativeman.co.jp/artist/2027/02weezer/#:~:text=Zepp%20Osaka%20Bayside",
+    "source": "Official Creativeman Osaka listing",
+    "image": "sound",
+    "start": "2027-02-16",
+    "end": "2027-02-16",
+    "online": false,
+    "checked": "2027-01-02",
+    "priority": 0
   }
 ];
