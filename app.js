@@ -1,5 +1,5 @@
 const categories={sound:"Music",art:"Art",culture:"Culture",regular:"Regular Osaka",folklore:"Ritual & folklore",walks:"WYRD walks",theatre:"Comedy & theatre",records:"Record shops"};
-const departments=[["sound","Music","Underground sound and live music"],["art","Art","Uncanny exhibitions and independent galleries"],["culture","Culture","Curious talks, markets and gatherings"],["regular","Regular Osaka","Food, festivals and popular outings"],["folklore","Ritual & folklore","Seasonal customs and strange stories"],["walks","WYRD walks","Explore the overlooked city"],["theatre","Comedy & theatre","Experimental and participatory performance"],["records","Record shops","Independent shops and crate digging"],["archive","This Time Next Year","Past discoveries by calendar month"]];
+const departments=[["sound","Music","Underground sound and live music"],["art","Art","Uncanny exhibitions and independent galleries"],["culture","Culture","Curious talks, markets and gatherings"],["regular","Regular Osaka","Food, festivals and popular outings"],["outer-rim","WYRD Outer Rim","Kobe & Kyoto · distinctive gigs and art"],["folklore","Ritual & folklore","Seasonal customs and strange stories"],["walks","WYRD walks","Explore the overlooked city"],["theatre","Comedy & theatre","Experimental and participatory performance"],["records","Record shops","Independent shops and crate digging"],["archive","This Time Next Year","Past discoveries by calendar month"]];
 const page=new URLSearchParams(location.search).get("page")||"home";
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem("wyrd-saved")||"[]"))}catch{}
 const $=id=>document.getElementById(id);
@@ -7,9 +7,11 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 function jstDay(now=new Date()){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Tokyo",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(now).filter(p=>p.type!=="literal").reduce((a,p)=>(a[p.type]=p.value,a),{});}
 function todayISO(now=new Date()){const d=jstDay(now);return d.year+"-"+d.month+"-"+d.day}
 function active(e,day){return e.permanent===true||e.end>=day}
+function isOsaka(e){return !e.region||e.region==="osaka"}
+function isOuterRim(e){return !e.online&&["kobe","kyoto"].includes(e.region)&&["sound","art"].includes(e.category)}
 function order(a,b){return (b.priority||0)-(a.priority||0)||a.start.localeCompare(b.start)||a.id.localeCompare(b.id)}
 function selectSections(day){
- const local=events.filter(e=>!e.online&&!e.permanent&&active(e,day)).sort(order);
+ const local=events.filter(e=>!e.online&&isOsaka(e)&&!e.permanent&&active(e,day)).sort(order);
  const preferred=local.find(e=>e.id===edition.featureId);
  const feature=preferred||local[0]||null;
  const secondary=local.filter(e=>e.id!==feature?.id&&e.priority>0).slice(0,4);
@@ -58,8 +60,8 @@ function render(){
  if(page==="home"){const s=selectSections(day);$("feature").replaceChildren(featureCard(s.feature,day));fill($("secondary"),s.secondary,day);fill($("online"),s.online.slice(0,3),day);fill($("upcoming"),s.upcoming.slice(0,6),day);return}
  const q=$("search").value;const label=departments.find(d=>d[0]===page)?.[1]||({online:"Online events",osaka:"All Osaka events",saved:"Saved discoveries"}[page]||"Discoveries");$("pageHeading").textContent=label;document.title=label+" · WYRD Osaka";
  if(page==="archive"){archive($("pageContent"),day,q);return}
- const list=events.filter(e=>matches(e,q)&&(page==="saved"?saved.has(e.id):active(e,day)&&(page==="online"?e.online:page==="osaka"?!e.online:e.category===page))).sort((a,b)=>a.start.localeCompare(b.start));
- fill($("pageContent"),list,day,page==="saved"?"Nothing saved yet. Use the heart on any event.":undefined);
+ const list=events.filter(e=>matches(e,q)&&(page==="saved"?saved.has(e.id):active(e,day)&&(page==="online"?e.online:page==="outer-rim"?isOuterRim(e):page==="osaka"?!e.online&&isOsaka(e):isOsaka(e)&&e.category===page))).sort((a,b)=>a.start.localeCompare(b.start));
+ fill($("pageContent"),list,day,page==="saved"?"Nothing saved yet. Use the heart on any event.":page==="outer-rim"?"No verified WYRD gigs or art in Kobe or Kyoto yet. Check back after the next bulletin.":undefined);
 }
 $("home").hidden=page!=="home";$("page").hidden=page==="home";
 departments.forEach(([key,title,desc])=>{const a=el("a","department");a.href="?page="+key;a.append(el("strong","",title),el("span","",desc));$("departmentLinks").append(a)});
