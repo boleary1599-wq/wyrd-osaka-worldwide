@@ -121,3 +121,17 @@ Nakanoshima Museum of Art: rechecked Sako Teppei exhibition in [Japanese](https:
 
 ### Staged test batch 2 — international touring follow-up
 First-batch live Chrome verification confirmed 2 JAN 2027, all six new Music records, the two new local events in homepage picks, and Sako featured selection retained. Second batch admitted eight already sourced leads: Europe — Japan 2027 (2027-01-15); Incognito (2027-01-23); Blicher Hemmer Gadd (2027-01-24); The Lemon Twigs — Japan tour (2027-01-24); Finn Wolfhard — The Common Side Effects (2027-02-08); Chapterhouse — Whirlpool anniversary (2027-02-18); Jon Cleary — solo piano (2027-02-24); Pete Roth Trio featuring Bill Bruford (2027-03-26). Dates and fees verified against the promoter/venue's Osaka block only; for Pete Roth trio prices corroborated with https://www.billboard-live.com/osaka/schedules?month=2027-03-01 and venue detail, distinguishing per-person seats from two-person box. Osaka Jon Cleary explicitly sold out, no stock assumed for other acts. Incognito's U23 fee and separate drink charge retained. All 77 prior records preserved; 85 total, zero duplicate keys, second feed commit 24f93a187453381c4f009302ab0f9e111d0555d5 exact readback. No full broad harvest or future scheduled success claimed. Next priorities: oldest unchecked official art, cinema, zine, online, local independent sources plus extended touring horizon. 
+
+
+## 2 January 2027 — WYRD Outer Rim starter sweep (Kobe and Kyoto only)
+
+| Source | Role | Coverage |
+|---|---|---|
+| [HELLUVA LOUNGE](https://helluva.jp/calendar/) | Kobe underground music | Jan/Feb calendar sampled; [9 Jan detail](https://helluva.jp/event/helluva-lounge-presents-920/) checked, actual advance/door prices override generic free calendar metadata. One admitted. |
+| [Hyogo Prefectural Museum of Art](https://www.artm.pref.hyogo.jp/exhibition/channel17_kurokawa/index.html) | Kobe art | Gaku Kurokawa exhibition detail read, admission, holiday closure, cancelled artist appearances verified. One admitted. |
+| [Former Guggenheim House / Shioya Music](https://nedogu.com/event/33221) | Kobe independent music | January programme sampled; no event admitted on this pass, future detailed checks queued. |
+| [UrBANGUILD](https://urbanguild.net/events/) | Kyoto experimental music/performance | Jan–Mar index sampled; Jan 30 Ambient Delicatessen and Feb 23 Kinski vs Acid Mothers Temple checked against official event detail links. Two admitted. |
+| [KUNST ARZT](https://www.kunstarzt.com/) | Kyoto artist-run gallery | January Arakawa exhibition dates, venue and closure verified; admission not stated. One admitted. |
+| [Kyoto ddd Gallery](https://www.dnpfcp.jp/gallery/ddd/jp/00000867) | Kyoto experimental art/design | INTEXT exhibition dates, hours, fee, closure verified. One admitted. |
+
+Partial starter pass: six new unique verified records (two Kobe, four Kyoto), retained all preceding 85 records, 91 combined current/archive records. Only visual art and music included, no Nara, wider Hyogo/Kyoto prefecture, or general tourist listings. No ticket inventory asserted. New field region: "kobe" or "kyoto"; existing category art/sound unchanged, online:false, priority:0, city in venue. Separate ?page=outer-rim keeps these off Osaka homepage and category pages. Other calendars queued. Source feed commit 17c714ae0973235b6261a4e0080ec55df0539e82, routing commit a99ba1d849db2d615f6f5f8104258b3f5de19895; readbacks matched. This is not a comprehensive Outer Rim harvest.
